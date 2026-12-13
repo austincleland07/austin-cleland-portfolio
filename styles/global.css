@@ -1,7 +1,17 @@
-/**********************
+/***************************************************************************
+global.css
+The idea behind this file is to have it eb the foundation for font and colors, 
+so it should more than likley never be touched. 
+ALL EDITABLE CSS IS PLACES IN MAIN.CSS
+*****************************************************************************/
+
+
+
+
+/***************************************************************************
 Global Colors
 (Use by "var(--green-80);")
-**********************/
+*****************************************************************************/
 :root {
     /*Green colors*/
     --green-10: #153825;
@@ -43,59 +53,64 @@ Global Colors
     --lightblue-90: #D7F1F4;
     --lightblue-95: #EBF8FA;
     --lightblue-98: #F7FCFD;
+
+    /*Link Colors*/
+    --link-color: #1a5fd0;
+    --link-hover: #c62828;
 }
 
 
-/**********************
+/***************************************************************************
 Global Fonts
 (Use by calling "<p class="body">text here.</p>")
-**********************/
+*****************************************************************************/
+
 :root {
     --font-heading: "Merriweather", serif;
     --font-body: "Nunito Sans", sans-serif;
-    --font-display: "Syne Mono", monospace;
+    --font-display: "Space Grotesk", sans-serif;
 }
 
 .h1 {
     font-family: var(--font-heading);
     font-size: clamp(2.25rem, 2rem + 1.25vw, 3rem);
     font-weight: 400;
-    line-height: 1.1;
+    line-height: 1.3;
 }
 
 .h2 {
     font-family: var(--font-heading);
-    font-size: clamp(1.9rem, 1.783rem + 0.583vw, 2.25rem);
+    font-size: clamp(2.25rem, 1.783rem + 0.583vw, 2.5rem);
     font-weight: 400;
-    line-height: 1.1;
+    line-height: 1.3;
 }
 
 .h3 {
     font-family: var(--font-heading);
     font-size: clamp(1.7rem, 1.6rem + 0.5vw, 2rem);
-    font-weight: 700;
-    line-height: 1.1;
+    font-weight: 800;
+    line-height: 1.3;
 }
 
 .h4 {
     font-family: var(--font-heading);
     font-size: clamp(1.5rem, 1.375rem + 0.625vw, 1.875rem);
     font-weight: 400;
-    line-height: 1.1;
+    line-height: 1.3;
 }
 
 .h5 {
     font-family: var(--font-heading);
     font-size: clamp(1.25rem, 1.167rem + 0.417vw, 1.5rem);
     font-weight: 500;
-    line-height: 1.1;
+    line-height: 1.3;
 }
 
 .h6 {
     font-family: var(--font-heading);
     font-size: clamp(1.125rem, 1.083rem + 0.208vw, 1.25rem);
     font-weight: 500;
-    line-height: 1.1;
+    line-height: 1.3;
 }
 
 .body {
@@ -114,16 +129,17 @@ Global Fonts
 
 .compact {
     font-family: var(--font-body);
-    font-size: clamp(0.875rem, 0.833rem + 0.208vw, 1rem);
+    font-size: clamp(0.675rem, 0.833rem + 0.208vw, 0.850rem);
     font-weight: 400;
     line-height: 1.5;
 }
 
 .anchor {
     font-family: var(--font-body);
-    font-size: clamp(1.5rem, 1.45rem + 0.25vw, 1.65rem);
-    font-weight: 700;
-    line-height: 1.3;
+    font-size: clamp(0.975rem, 0.833rem + 0.208vw, 1.125rem);
+    letter-spacing: 0.05em;
+    font-weight: 900;
+    line-height: 1.2;
     text-transform: uppercase;
 }
 
@@ -131,19 +147,114 @@ Global Fonts
     font-family: var(--font-display);
     font-size: clamp(3rem, 2.208rem + 3.958vw, 5.375rem);
     font-weight: 400;
-    line-height: 1.1;
+    line-height: 1.3;
 }
 
 .d2 {
     font-family: var(--font-display);
     font-size: clamp(2.5rem, 2rem + 2.5vw, 4rem);
-    font-weight: 400;
-    line-height: 1.1;
+    font-weight: 700;
+    line-height: 1.3;
 }
 
 .d3 {
     font-family: var(--font-display);
     font-size: clamp(2rem, 1.667rem + 1.667vw, 3rem);
     font-weight: 400;
-    line-height: 1.1;
+    line-height: 1.3;
+}
+
+/***************************************************************************
+Baseline Link Styles
+<a href"#">Hello World</a>
+*****************************************************************************/
+
+a {
+    color: var(--link-color);
+    text-decoration: underline;
+    transition: color 0.1s;
+}
+
+a:hover {
+    color: var(--link-hover);
+    text-decoration: none;
+}
+
+/*******
+ALSO ADDS TAB FOCUS INDICATOR FOR EVERY LINK ON THE ENTIRE WEBSITE
+*******/
+a:focus-visible {
+    outline: 3px solid var(--link-hover);
+    outline-offset: 2px;
+}
+
+:focus-visible {
+    outline: 2px solid var(--link-hover);
+    outline-offset: 2px;
+}
+
+/*
+ If you need to override this on a specific section, like if theres a dark or red background,
+then this is an example of css to use:
+.section-dark :focus-visible {
+    outline-color: var(--neutral-98);
+}
+*/
+
+
+/***************************************************************************
+Fall back styles, so you don't have to use the 
+proper class for it to display properly
+With this code, using "<h1>Hello World</h1>" will will have 
+the same style as "<h1 cleass ="h1">Hello World</h1>"
+*****************************************************************************/
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.25rem, 2rem + 1.25vw, 3rem);
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.25rem, 1.783rem + 0.583vw, 2.5rem);
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.7rem, 1.6rem + 0.5vw, 2rem);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+h4 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 1.375rem + 0.625vw, 1.875rem);
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+h5 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.25rem, 1.167rem + 0.417vw, 1.5rem);
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+h6 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.125rem, 1.083rem + 0.208vw, 1.25rem);
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--neutral-10);
+    font-size: clamp(1rem, 0.958rem + 0.208vw, 1.125rem);
+    font-weight: 400;
+    line-height: 1.5;
 }

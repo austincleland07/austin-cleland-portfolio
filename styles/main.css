@@ -1,3 +1,39 @@
+/********************************************************
+Main.css
+The purpose of this is to, using global.css, add all of the 
+styles used on the website
+********************************************************/
+
+
+/********************************************************
+Header Styles
+********************************************************/
+
+.header-container {
+  background-color: var(--green-30);
+  color: var(--neutral-100);
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+.navigation-links {
+  color: white;
+  background: var(--green-50);
+  padding: 12px;
+  border-radius: 9px;
+  
+}
+
+
+
+
+
+
+
+
+
 /* Layout */
 .container {
   width: min(100% - 2rem, 70rem);

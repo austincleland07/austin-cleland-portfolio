@@ -17,9 +17,12 @@
   <link rel="stylesheet" href="styles/global.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <!--Show header.html on the top of he page-->
   <div id="header"></div>
 
+  <main id="main-content" tabindex="-1">
+  <!--HERO SECTION-->
   <section class="home-hero-section" id="home">
     <div class="hero-left">
       <img class="hero-image" src="images/Austin-Cleland-Headshot.jpg" alt="Austin Cleland Headshot" width="500"
@@ -29,7 +32,7 @@
     <div class="hero-right">
       <p class="compact hero-eyebrow">Computer Programming / Web Development</p>
       <h1 class="d2">Austin Cleland</h1>
-      <p class="jumbo hero-tagline">Building clean, scalable, and user-centric software.</p>
+      <!--<p class="jumbo hero-tagline">Building clean, scalable, and user-centric software.</p>-->
   
       <ul class="chips">
         <li>HTML/CSS</li>
@@ -49,17 +52,18 @@
       <div class="hero-actions">
         <a href="#projects" class="button button--primary">View my projects</a>
         <a href="#contact" class="button button--secondary">Get in touch</a>
-        <a href="#next-section" class="scroll-arrow" aria-label="Scroll down">
-          <svg class="down-arrow" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        <svg class="down-arrow" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 5v14M19 12l-7 7-7-7" />
-          </svg>
-        </a>
+          <path d="M12 5v14M19 12l-7 7-7-7" />
+        </svg>
+        
 
       </div>
     </div>
   </section>
 
+
+  <!--PROJECTS SECTION-->
   <section class="projects-section" id="projects">
     <h2 class="h1 projects-header">Projects</h2>
     <p class="jumbo projects-intro">Good design works for everyone. Here's some of the work I'm proud of.</p>
@@ -104,36 +108,119 @@
     </div>
   </section>
 
-  <main>
-    <section id="about" class="section-dark">
-      <h1 class="h1">Heading 1</h1>
-      <h1 class="h2">Heading 2</h1>
-      <h1 class="h3">Heading 3</h1>
-      <h1 class="h4">Heading 4</h1>
-      <h1 class="h5">Heading 5</h1>
-      <h1 class="h6">Heading 6</h1>
-      <h1 class="body">Body Text test. Body test text. Hello World</h1>
-      <h1 class="jumbo">Jumbo Text test. Jumbo test text. Hello World</h1>
-      <h1 class="compact">Compact Text test. Compact test text. Hello World</h1>
-      <h1 class="anchor">View More</h1>
-      <h1 class="d1">Display 1</h1>
-      <h1 class="d2">Display 2</h1>
-      <h1 class="d3">Display 3</h1>
-      <a href="#">Hello World</a>
 
-      <p class="body">My name is Austin, and I am a student at LCC</p>
-      <p>This is a change i made</p>
-    </section>
+  <!--ABOUT SECTION-->
+  <section class="about-section" id="about">
+    <h2 class="h1 about-header">About Me</h2>
+    <p class="jumbo about-intro">Web developer who builds accessible, reliable sites for real organizations.</p>
+  
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="body">I'm a computer programming student at LCC who has spent the past year and a half building and
+          deploying websites for townships, cities, and small businesses. [One sentence on how you got into this.]</p>
+        <p class="body">I care about the parts people don't always see: accessibility, clean structure, and sites that are
+          easy for non-technical staff to keep updated. [One sentence on what you want to do next.]</p>
+  
+        <div class="about-actions">
+          <a href="files/Austin-Cleland-Resume.pdf" class="button button--green" download>Download resume</a>
+          <a href="#contact" class="button button--outline">Get in touch</a>
+        </div>
+      </div>
+  
+      <dl class="about-facts">
+        <div>
+          <dt>Education</dt>
+          <dd>[Program], LCC, [expected graduation]</dd>
+        </div>
+        <div>
+          <dt>Experience</dt>
+          <dd>1.5+ years building and deploying 50+ websites</dd>
+        </div>
+        <div>
+          <dt>Focus</dt>
+          <dd>Accessible, full-stack web development</dd>
+        </div>
+        <div>
+          <dt>Looking for</dt>
+          <dd>[Internships / full-time roles], starting [date]</dd>
+        </div>
+        <div>
+          <dt>Location</dt>
+          <dd>[City, State] · [Open to remote / relocation]</dd>
+        </div>
+      </dl>
+    </div>
+  
+    <ul class="about-strengths">
+      <li>
+        <h3 class="h5">Accessibility first</h3>
+        <p class="body">Sites built to work for everyone, on every device, with keyboard and screen reader support.</p>
+      </li>
+      <li>
+        <h3 class="h5">Full-stack range</h3>
+        <p class="body">From HTML and CSS to PHP and SQL, including designing a database from the ground up.</p>
+      </li>
+      <li>
+        <h3 class="h5">Reliable delivery</h3>
+        <p class="body">50+ production sites launched, with a focus on automation, deployment, and uptime.</p>
+      </li>
+    </ul>
+  </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <!-- Add projects here -->
-    </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <!-- Add contact info here -->
-    </section>
+
+  <!--CONTACT SECTION-->
+  <section class="contact-section" id="contact">
+    <h2 class="h1 contact-header">Contact</h2>
+    <p class="jumbo contact-intro">Have a project, an opening, or a question? Send me a message.</p>
+  
+    <div class="contact-grid">
+      <dl class="contact-details">
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:austincleland07@gmail.com">austincleland07@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt>GitHub</dt>
+          <dd><a href="[your GitHub URL]" target="_blank" rel="noopener">[github.com/username]</a></dd>
+        </div>
+        <div>
+          <dt>LinkedIn</dt>
+          <dd><a href="[your LinkedIn URL]" target="_blank" rel="noopener">[linkedin.com/in/username]</a></dd>
+        </div>
+        <div>
+          <dt>Response time</dt>
+          <dd>I usually reply within 1 to 2 business days.</dd>
+        </div>
+      </dl>
+  
+      <form class="contact-form" action="https://formsubmit.co/austincleland07@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from your portfolio">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://[your-site-url]/thanks.html">
+        <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  
+        <p class="compact">All fields are required.</p>
+  
+        <div class="form-field">
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" name="name" autocomplete="name" required>
+        </div>
+  
+        <div class="form-field">
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" name="email" autocomplete="email" required>
+        </div>
+  
+        <div class="form-field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="6" required></textarea>
+        </div>
+  
+        <button type="submit" class="button button--green">Send message</button>
+      </form>
+    </div>
+  </section>
   </main>
 
   <!--Show footer.html on the top of he page-->

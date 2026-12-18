@@ -57,6 +57,9 @@ Global Colors
     /*Link Colors*/
     --link-color: #1a5fd0;
     --link-hover: #c62828;
+
+    /*Page Size for mobile*/
+    --page-gutter: clamp(24px, 12vw, 225px);
 }
 
 

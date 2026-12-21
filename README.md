@@ -1,10 +1,10 @@
-# Your Name — Developer Portfolio
+# Austin Cleland — Developer Portfolio
 
 Personal portfolio website showcasing my web development and programming projects, technical skills, and contact links.
 
 **Live site:** https://austincleland07.github.io/austin-cleland-portfolio/
 
-!git-hub-assets/portfolio-homepage.png
+git-hub-assets/portfolio-homepage.png
 
 ## Features
 

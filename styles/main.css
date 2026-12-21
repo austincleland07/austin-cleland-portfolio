@@ -450,10 +450,6 @@ About Section
   color: var(--green-30);
 }
 
-.about-intro {
-  margin: 5px 0 50px;
-  color: var(--neutral-20);
-}
 
 /* Bio + facts */
 .about-grid {
@@ -530,19 +526,7 @@ About Section
   margin-top: 56px;
 }
 
-.about-strengths li {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding: 24px;
-  border-radius: 9px;
-  border-top: 4px solid var(--green-30);
-  background: var(--green-98);
-}
 
-.about-strengths p {
-  color: var(--neutral-30);
-}
 
 @media (max-width: 48rem) {
   .about-grid {
@@ -552,6 +536,73 @@ About Section
   .about-strengths {
     margin-top: 40px;
   }
+}
+
+
+
+/********************************************************
+Skills Section
+********************************************************/
+.skills-section {
+  background: var(--green-98);
+  padding: 58px var(--page-gutter);
+}
+
+.skills-header {
+  color: var(--green-30);
+}
+
+.skills-intro {
+  margin: 5px 0 24px;
+  color: var(--neutral-20);
+}
+
+.skills-key {
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  gap: 1rem;
+}
+
+/* Group card */
+.skill-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--neutral-100);
+  border: 1px solid var(--green-30);
+  border-radius: 9px;
+  padding: 24px;
+}
+
+.skill-group h3 {
+  color: var(--green-30);
+}
+
+/* Chips */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.skill-chip {
+  padding: 4px 12px;
+  border: 1px solid var(--green-70);
+  border-radius: 999px;
+  background: var(--green-95);
+  color: var(--green-20);
+  font-size: 0.875rem;
+}
+
+.skill-chip--learning {
+  background: var(--neutral-100);
+  border: 1px dashed var(--green-30);
 }
 
 
@@ -715,5 +766,400 @@ Footer Styles
 
   .site-footer nav {
     justify-content: center;
+  }
+}
+
+
+
+
+/********************************************************
+Project Detail Page
+********************************************************/
+.project-hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  background: var(--green-30);
+  color: var(--neutral-100);
+  padding: 48px var(--page-gutter);
+  box-shadow: 0 15px 8px -8px var(--neutral-40);
+}
+
+.project-hero .jumbo {
+  max-width: 60ch;
+}
+
+.project-hero :focus-visible {
+  outline-color: var(--neutral-100);
+}
+
+.project-back {
+  color: var(--green-80);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.project-back:hover {
+  color: var(--neutral-100);
+  text-decoration: underline;
+}
+
+.project-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Content sections */
+.project-section {
+  background: var(--neutral-100);
+  padding: 58px var(--page-gutter);
+}
+
+.project-section--tint {
+  background: var(--green-98);
+}
+
+.project-section h2 {
+  color: var(--green-30);
+}
+
+.project-overview {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+}
+
+.project-overview-text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 60ch;
+}
+
+.project-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Feature cards */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 1rem;
+  margin-top: 24px;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--neutral-100);
+  border: 1px solid var(--green-30);
+  border-radius: 9px;
+  padding: 24px;
+}
+
+.feature-card h3 {
+  color: var(--green-30);
+}
+
+.feature-card p {
+  color: var(--neutral-30);
+}
+
+/* Screenshots */
+.shots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  gap: 1rem;
+  margin-top: 24px;
+}
+
+.shot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.shot img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  background: var(--green-90);
+  border: 1px solid var(--green-30);
+  border-radius: 9px;
+}
+
+.shot figcaption {
+  font-size: 0.875rem;
+  color: var(--neutral-30);
+}
+
+/* Bottom navigation */
+.project-nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: var(--neutral-95);
+  padding: 40px var(--page-gutter);
+}
+
+@media (max-width: 48rem) {
+  .project-overview {
+    grid-template-columns: 1fr;
+  }
+}
+
+.project-lead {
+  max-width: 70ch;
+  margin: 16px 0 24px;
+}
+
+.project-section--blue {
+  background: var(--lightblue-95);
+}
+
+/* Confidentiality notice */
+.project-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--neutral-100);
+  border: 1px solid var(--lightblue-30);
+  border-left: 6px solid var(--lightblue-40);
+  border-radius: 9px;
+  padding: 16px 20px;
+  margin: 16px 0 32px;
+}
+
+.project-notice svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: var(--lightblue-30);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.project-notice p {
+  color: var(--neutral-20);
+}
+
+/* Mockups */
+.mock-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.mock-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mock-figure figcaption {
+  font-size: 0.875rem;
+  color: var(--neutral-30);
+}
+
+.mock {
+  display: grid;
+  grid-template-columns: minmax(8rem, 11rem) 1fr;
+  overflow: hidden;
+  background: var(--neutral-100);
+  border: 1px solid var(--lightblue-30);
+  border-radius: 9px;
+  box-shadow: 0 8px 30px var(--lightblue-70);
+  font-size: 0.875rem;
+}
+
+.mock--single {
+  grid-template-columns: 1fr;
+}
+
+.mock-side {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--lightblue-10);
+  padding: 16px 12px;
+}
+
+.mock-brand {
+  font-weight: 700;
+  color: var(--neutral-100);
+  padding: 0 8px 12px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--lightblue-20);
+}
+
+.mock-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  color: var(--lightblue-80);
+}
+
+.mock-nav-item--active {
+  background: var(--lightblue-30);
+  color: var(--neutral-100);
+}
+
+.mock-nav-item svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.mock-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  min-width: 0;
+}
+
+.mock-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mock-title {
+  font-weight: 700;
+  color: var(--lightblue-10);
+}
+
+.mock-tag {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--lightblue-90);
+  color: var(--lightblue-20);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Grade table */
+.mock-table-wrap {
+  overflow-x: auto;
+}
+
+.mock-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mock-table th,
+.mock-table td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid var(--lightblue-90);
+  white-space: nowrap;
+}
+
+.mock-table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--lightblue-30);
+}
+
+.mock-cell {
+  display: inline-block;
+  min-width: 2.5rem;
+  padding: 2px 8px;
+  text-align: center;
+  background: var(--lightblue-98);
+  border: 1px solid var(--lightblue-70);
+  border-radius: 6px;
+}
+
+.mock-levels {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.mock-level {
+  padding: 2px 10px;
+  border: 1px solid var(--lightblue-70);
+  border-radius: 999px;
+  color: var(--lightblue-30);
+}
+
+.mock-level--on {
+  background: var(--lightblue-30);
+  border-color: var(--lightblue-30);
+  color: var(--neutral-100);
+}
+
+/* Usage rows */
+.mock-usage-row {
+  display: grid;
+  grid-template-columns: 6rem 1fr 6rem;
+  align-items: center;
+  gap: 12px;
+}
+
+.mock-meter {
+  display: block;
+  height: 10px;
+  overflow: hidden;
+  background: var(--lightblue-90);
+  border-radius: 999px;
+}
+
+.mock-meter span {
+  display: block;
+  height: 100%;
+  background: var(--lightblue-40);
+  border-radius: 999px;
+}
+
+.mock-status {
+  font-weight: 700;
+  color: var(--lightblue-30);
+}
+
+.mock-status--low {
+  color: var(--neutral-10);
+}
+
+@media (max-width: 48rem) {
+  .mock {
+    grid-template-columns: 1fr;
+  }
+
+  .mock-side {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .mock-brand {
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .mock-usage-row {
+    grid-template-columns: 5rem 1fr 4.5rem;
+    gap: 8px;
   }
 }

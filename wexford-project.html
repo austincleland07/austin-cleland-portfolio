@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wexford Montessori Learning Dashboard | Austin Cleland</title>
+    <meta name="description"
+        content="Case study: a full-stack PHP and MySQL web app that replaced Google Sheets for 20+ teachers tracking 300+ students across 6 grade levels.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;500;700&family=Nunito+Sans:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div id="header"></div>
+
+    <main id="main-content" tabindex="-1">
+
+        <section class="project-hero">
+            <a href="index.html#projects" class="project-back"><span aria-hidden="true">←</span> Back to projects</a>
+
+            <h1 class="d3">Wexford Montessori Learning Dashboard</h1>
+            <p class="jumbo">A full-stack PHP and MySQL web app that replaced Google Sheets and gave teachers one place
+                to track student progress.</p>
+           
+
+            
+        </section>
+
+        <section class="project-section">
+            <div class="project-overview">
+                <div class="project-overview-text">
+                    <h2 class="h2">The problem</h2>
+                    <p class="body">Teachers at Wexford Montessori were tracking everything by hand in Google Sheets.
+                        That meant a lot of repeated, manual work that didn't need to exist.</p>
+                    <p class="body">The school wanted a tool where a teacher could type in a few numbers and have
+                        everything sync up automatically for every student. We built a web application that does exactly
+                        that.</p>
+                </div>
+
+                <div class="project-stack">
+                    <h2 class="h5">Built with</h2>
+                    <ul class="skill-list">
+                        <li class="skill-chip">HTML</li>
+                        <li class="skill-chip">CSS</li>
+                        <li class="skill-chip">Bootstrap</li>
+                        <li class="skill-chip">JavaScript</li>
+                        <li class="skill-chip">PHP</li>
+                        <li class="skill-chip">MySQL</li>
+                        <li class="skill-chip">phpMyAdmin</li>
+                        <li class="skill-chip">cPanel</li>
+                        <li class="skill-chip">WHM</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section project-section--tint">
+            <h2 class="h2">What the app does</h2>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3 class="h5">Secure login</h3>
+                    <p class="body">A login page with two-factor authentication that recognizes whether the person
+                        signing in is an admin or a teacher.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">Fast grade entry</h3>
+                    <p class="body">Teachers enter class grades as numbers and pick a level of mastery with a click, and
+                        everything syncs to the database.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">Admin section</h3>
+                    <p class="body">Admins can update other admins, add students, photos, teachers, and classes, move
+                        students between grade levels, and see usage stats for each teacher.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">Easy navigation</h3>
+                    <p class="body">A left-side menu with icons takes users to their home page, classes, students,
+                        helpful links, and more.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2 class="h2">My role</h2>
+            <p class="body project-lead">I worked on a team of three and had a hand in every part of the project,
+                including setting up the database and adding new pages. Most of my time went into building pages that
+                sync properly with the database and store every student's data correctly. These are the pieces I built:
+            </p>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3 class="h5">Photo uploader</h3>
+                    <p class="body">An image uploader that automatically matches each photo to the right student ID.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">One-click grade advance</h3>
+                    <p class="body">A simple way to move every student up to the next grade level at once.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">Teacher usage tracker</h3>
+                    <p class="body">A view showing how much each teacher uses the app, and whether their students are
+                        keeping up with the rest of the school.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">Admin-only pages</h3>
+                    <p class="body">Checks that keep admin pages hidden from anyone who isn't an admin.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="project-section project-section--tint">
+            <h2 class="h2">How it works</h2>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3 class="h5">Database design</h3>
+                    <p class="body">About 8 tables hold everything: users, classes, specific lessons, and the data that
+                        connects them.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">Access control</h3>
+                    <p class="body">A column in the users table is 1 for admins and 0 for everyone else, and each
+                        protected page checks it. Admins see extra links on their home page for editing classes,
+                        teachers, and more.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">Photo upload system</h3>
+                    <p class="body">Uploads are checked with getimagesize() instead of trusting file extensions, and
+                        must match the format the app needs. Old files are moved into an archive folder automatically.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="h5">Searchable student dropdown</h3>
+                    <p class="body">Keyboard navigation works fully and was built to meet WCAG AA. The list stays open
+                        until the user closes it.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="project-section project-section--blue">
+            <h2 class="h2">Mockups</h2>
+
+            <div class="project-notice">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 8v5M12 16.5v.5" />
+                </svg>
+                <p class="body"><strong>Confidential.</strong> I'm not allowed to show the real application or any real
+                    student or teacher data. These are example mockups I built with placeholder names and sample
+                    numbers. They show the kind of interface, not the real one, and the colors and layout differ from
+                    the actual app.</p>
+            </div>
+
+            <div class="mock-stack">
+
+                <figure class="mock-figure">
+                    <div class="mock" role="img"
+                        aria-label="Mockup of a class page. A left menu lists Home, Classes, Students, and Helpful links. The main area shows a table of sample students with grade numbers and a mastery level selector.">
+                        <div class="mock-side">
+                            <p class="mock-brand">Dashboard</p>
+                            <span class="mock-nav-item">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M3 11l9-8 9 8M5 10v10h14V10" />
+                                </svg>
+                                Home
+                            </span>
+                            <span class="mock-nav-item mock-nav-item--active">
+                                <svg viewBox="0 0 24 24">
+                                    <rect x="3" y="3" width="7" height="7" />
+                                    <rect x="14" y="3" width="7" height="7" />
+                                    <rect x="3" y="14" width="7" height="7" />
+                                    <rect x="14" y="14" width="7" height="7" />
+                                </svg>
+                                Classes
+                            </span>
+                            <span class="mock-nav-item">
+                                <svg viewBox="0 0 24 24">
+                                    <circle cx="12" cy="8" r="4" />
+                                    <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+                                </svg>
+                                Students
+                            </span>
+                            <span class="mock-nav-item">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" />
+                                </svg>
+                                Helpful links
+                            </span>
+                        </div>
+
+                        <div class="mock-main">
+                            <div class="mock-bar">
+                                <span class="mock-title">Sample Class A</span>
+                                <span class="mock-tag">Sample data</span>
+                            </div>
+
+                            <div class="mock-table-wrap">
+                                <table class="mock-table">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Student</th>
+                                            <th scope="col">Score 1</th>
+                                            <th scope="col">Score 2</th>
+                                            <th scope="col">Mastery</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Student A</td>
+                                            <td><span class="mock-cell">8</span></td>
+                                            <td><span class="mock-cell">9</span></td>
+                                            <td><span class="mock-levels"><span class="mock-level">1</span><span
+                                                        class="mock-level">2</span><span
+                                                        class="mock-level mock-level--on">3</span></span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Student B</td>
+                                            <td><span class="mock-cell">6</span></td>
+                                            <td><span class="mock-cell">7</span></td>
+                                            <td><span class="mock-levels"><span class="mock-level">1</span><span
+                                                        class="mock-level mock-level--on">2</span><span
+                                                        class="mock-level">3</span></span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Student C</td>
+                                            <td><span class="mock-cell">9</span></td>
+                                            <td><span class="mock-cell">10</span></td>
+                                            <td><span class="mock-levels"><span class="mock-level">1</span><span
+                                                        class="mock-level">2</span><span
+                                                        class="mock-level mock-level--on">3</span></span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Student D</td>
+                                            <td><span class="mock-cell">5</span></td>
+                                            <td><span class="mock-cell">6</span></td>
+                                            <td><span class="mock-levels"><span
+                                                        class="mock-level mock-level--on">1</span><span
+                                                        class="mock-level">2</span><span
+                                                        class="mock-level">3</span></span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    <figcaption>Example class page: enter numbers, choose a mastery level. Placeholder names and numbers
+                        only.</figcaption>
+                </figure>
+
+                <figure class="mock-figure">
+                    <div class="mock mock--single" role="img"
+                        aria-label="Mockup of an admin usage page. Four sample teachers each have a usage bar and a label showing whether their students are on pace with the school.">
+                        <div class="mock-main">
+                            <div class="mock-bar">
+                                <span class="mock-title">Admin: teacher usage</span>
+                                <span class="mock-tag">Sample data</span>
+                            </div>
+
+                            <div class="mock-usage-row">
+                                <span>Teacher A</span>
+                                <span class="mock-meter"><span style="width: 85%;"></span></span>
+                                <span class="mock-status">On pace</span>
+                            </div>
+                            <div class="mock-usage-row">
+                                <span>Teacher B</span>
+                                <span class="mock-meter"><span style="width: 62%;"></span></span>
+                                <span class="mock-status">On pace</span>
+                            </div>
+                            <div class="mock-usage-row">
+                                <span>Teacher C</span>
+                                <span class="mock-meter"><span style="width: 40%;"></span></span>
+                                <span class="mock-status mock-status--low">Behind</span>
+                            </div>
+                            <div class="mock-usage-row">
+                                <span>Teacher D</span>
+                                <span class="mock-meter"><span style="width: 74%;"></span></span>
+                                <span class="mock-status">On pace</span>
+                            </div>
+                        </div>
+                    </div>
+                    <figcaption>Example admin view: how much each teacher uses the app and whether their students are
+                        keeping up. Placeholder data only.</figcaption>
+                </figure>
+
+            </div>
+        </section>
+<!--
+        <section class="project-section">
+            <div class="project-overview">
+                <div class="project-overview-text">
+                    <h2 class="h2">Challenges and what I'd do differently</h2>
+                    <p class="body">[Something that was hard, such as a bug you tracked down or a decision you'd make
+                        differently now.]</p>
+                    <p class="body">[What you would add or change with more time.]</p>
+                </div>
+            </div>
+        </section>
+    -->
+        <section class="project-section project-section--tint">
+            <div class="project-overview">
+                <div class="project-overview-text">
+                    <h2 class="h2">The result</h2>
+                    <p class="body">The dashboard is used by 20+ teachers to track more than 300 students across 6 grade
+                        levels.</p>
+                    <p class="body">Teachers no longer have to maintain Google Sheets by hand. That saved them a lot of
+                        time, which they can now spend working with individual students and preparing class material.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <nav class="project-nav" aria-label="Project navigation">
+            <a href="index.html#projects" class="button button--outline">← All projects</a>
+            <a href="#" class="button button--green">Next project →</a>
+        </nav>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
